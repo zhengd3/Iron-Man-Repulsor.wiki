@@ -3,6 +3,11 @@ Iron Man has always been one of the most popular and powerful superhero in Marve
 
 My objective for this project is to further enhance the knowledge that I've gain from my [Midterm Project](https://github.com/zhengd3/ECE-387-Midterm-Project/wiki) by creating a functional Iron Man Repulsor.
 
+# Features
+* "Idle" State: Initial state. Sets Neopixel Ring to rainbow color.
+* "Bend" State: Turns all LEDs off.
+
+
 # Components
 Here are the essential components required for this project:
 * Arduino Uno
@@ -25,5 +30,9 @@ The picture above is the schematic for this project.
 * Pins 8,11,12, and 13 are for the stepper motor.
 
 # Code
+**How it Works:**
+
+sd
+
 # Issues/Challenges
 # Citation
