@@ -15,7 +15,7 @@ My objective for this project is to further enhance the knowledge that I've gain
 4. "**Recharge**" State:
     * Blinks the LEDs with red color.
 5. "**Missile**" State: 
-    * Rotates motor 180 degrees and then rotates it back in place.
+    * Rotates motor 180 degrees and then rotates it back in place. (Opens Forearm Missile Compartment)
     * Plays missile audio
 
 # Components
