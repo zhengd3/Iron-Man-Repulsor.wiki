@@ -21,6 +21,7 @@ The picture above is the schematic for this project.
 * Pin A0 is for the flex sensor.
 * Pins 2,3,4,5, and 10 are reserved for the Adafruit Wave Shield.
 * Pin 6 is assigned to the Neopixel Ring.
+* Pin 7 for Push-button.
 * Pins 8,11,12, and 13 are for the stepper motor.
 
 # Code
