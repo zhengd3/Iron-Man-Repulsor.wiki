@@ -4,9 +4,19 @@ Iron Man has always been one of the most popular and powerful superhero in Marve
 My objective for this project is to further enhance the knowledge that I've gain from my [Midterm Project](https://github.com/zhengd3/ECE-387-Midterm-Project/wiki) by creating a functional Iron Man Repulsor.
 
 # Features
-* "Idle" State: Initial state. Sets Neopixel Ring to rainbow color.
-* "Bend" State: Turns all LEDs off.
-
+1.  "**Idle**" State: 
+    * Initial state. 
+    * Sets Neopixel Ring to rainbow color.
+2.  "**Bend**" State: 
+    * Turns all LEDs off.
+3. "**Fire**" State:
+    * Brighten and fade the LEDs in white color.
+    * Plays Repulsor Audio.
+4. "**Recharge**" State:
+    * Blinks the LEDs with red color.
+5. "**Missile**" State: 
+    * Rotates motor 180 degrees and then rotates it back in place.
+    * Plays missile audio
 
 # Components
 Here are the essential components required for this project:
