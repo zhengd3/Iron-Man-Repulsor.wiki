@@ -1,3 +1,5 @@
+![](https://github.com/zhengd3/Iron-Man-Repulsor/blob/master/Pictures/Repulsor.png)
+
 # Introduction
 Iron Man has always been one of the most popular and powerful superhero in Marvel Universe. His iconic weapon, the Repulsor,  is a form in which a high density muon beam can be projected, as a powerful blast of concussive energy called Repulsor blasts. 
 
